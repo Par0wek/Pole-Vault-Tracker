@@ -1,0 +1,10 @@
+# Ignoruj foldery budowania Qt Creatora (Buildy)
+build-*/
+
+# Ignoruj pliki użytkownika Qt
+*.pro.user
+
+# Ignoruj pliki wykonywalne i binarne
+*.exe
+*.o
+*.obj

@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>400</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>400</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="autoFillBackground">
+   <bool>false</bool>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow, QDialog, QWidget#centralwidget, QWidget#Form {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #2c3e50, 
+                                stop:1 #000000);
+    color: white;
+}
+
+QPushButton {
+    background-color: #4a5f73;      
+    color: white;               
+    border: 1px solid #1a242f;      
+    border-radius: 6px;             
+    padding: 5px 15px;
+    font-family: &quot;Trebuchet MS&quot;;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #5b738c;
+}
+
+QPushButton:pressed {
+    background-color: #3a4b5c;
+}
+
+QSpinBox, QDoubleSpinBox, QComboBox, QDateEdit {
+    background-color: #293643;      
+    color: white;             
+    border: 1px solid #1a242f;     
+    border-radius: 4px;
+    padding: 4px;
+    font-family: &quot;Trebuchet MS&quot;;
+}
+
+
+QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus, QDateEdit:focus {
+    border: 1px solid #5b738c;       
+}
+
+
+QSpinBox::up-button, QSpinBox::down-button, 
+QDoubleSpinBox::up-button, QDoubleSpinBox::down-button {
+    background: #3a4f63;
+    border-left: 1px solid #1a242f;
+}
+
+
+QComboBox QAbstractItemView {
+    background-color: #293643;       
+    color: white;
+    selection-background-color: #4a5f73; 
+}
+
+
+QListWidget {
+    background-color: #232d38;       
+    color: white;                    
+    border: 2px solid #1a242f;       
+    border-radius: 8px;
+    padding: 5px;
+    font-family: &quot;Trebuchet MS&quot;;
+}
+
+
+QScrollBar:vertical {
+    background: #232d38;
+    width: 10px;
+    margin: 0px;
+}
+QScrollBar::handle:vertical {
+    background: #4a5f73;
+    min-height: 20px;
+    border-radius: 5px;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    background: none;
+}
+
+QCalendarWidget QWidget {
+    background-color: #232d38;  
+    color: white;                 
+}
+
+QCalendarWidget QNavigationBarWidget {
+    background-color: #293643;
+}
+
+QCalendarWidget QToolButton {
+    color: white;
+    background-color: transparent;
+    border: none;
+    font-size: 12px;
+}
+QCalendarWidget QToolButton:hover {
+    background-color: #4a5f73;
+}
+
+QCalendarWidget QMenu {
+    background-color: #232d38;
+    color: white;
+}
+
+QCalendarWidget QTableView {
+    background-color: #232d38;
+    selection-background-color: #4a5f73; 
+    selection-color: white;
+    gridline-color: #1a242f;            
+}
+
+QCalendarWidget QAbstractItemView:disabled {
+    color: #556a80;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="title">
+    <property name="geometry">
+     <rect>
+      <x>60</x>
+      <y>20</y>
+      <width>291</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: italic 28pt &quot;Palatino Linotype&quot;;</string>
+    </property>
+    <property name="text">
+     <string>Pole Vault Tracker</string>
+    </property>
+   </widget>
+   <widget class="QFrame" name="frame">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>90</y>
+      <width>321</width>
+      <height>421</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">#frame {
+    border: 2px solid #5b738c;  /* Jasny stalowy kolor (taki jak podświetlenie przycisku) */
+    border-radius: 8px;
+    background-color: transparent;
+}</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <widget class="QLabel" name="jumpLabel">
+     <property name="geometry">
+      <rect>
+       <x>70</x>
+       <y>10</y>
+       <width>191</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font: 24pt &quot;Trebuchet MS&quot;;</string>
+     </property>
+     <property name="text">
+      <string>Jump Details</string>
+     </property>
+    </widget>
+    <widget class="QWidget" name="formLayoutWidget">
+     <property name="geometry">
+      <rect>
+       <x>8</x>
+       <y>50</y>
+       <width>309</width>
+       <height>319</height>
+      </rect>
+     </property>
+     <layout class="QFormLayout" name="formLayout_2">
+      <property name="sizeConstraint">
+       <enum>QLayout::SizeConstraint::SetDefaultConstraint</enum>
+      </property>
+      <property name="labelAlignment">
+       <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignVCenter</set>
+      </property>
+      <property name="horizontalSpacing">
+       <number>10</number>
+      </property>
+      <property name="verticalSpacing">
+       <number>10</number>
+      </property>
+      <property name="leftMargin">
+       <number>10</number>
+      </property>
+      <property name="topMargin">
+       <number>10</number>
+      </property>
+      <property name="rightMargin">
+       <number>10</number>
+      </property>
+      <property name="bottomMargin">
+       <number>10</number>
+      </property>
+      <item row="0" column="0">
+       <widget class="QLabel" name="jumpDateLabel">
+        <property name="styleSheet">
+         <string notr="true">font: 14pt &quot;Trebuchet MS&quot;;</string>
+        </property>
+        <property name="text">
+         <string>Jump date: </string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QDateEdit" name="jumpDate">
+        <property name="calendarPopup">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="barHeightLabel">
+        <property name="styleSheet">
+         <string notr="true">font: 14pt &quot;Trebuchet MS&quot;;</string>
+        </property>
+        <property name="text">
+         <string>Bar height (m): </string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QDoubleSpinBox" name="barHeightDoubleSpinBox"/>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="stiffnesLabel">
+        <property name="styleSheet">
+         <string notr="true">font: 14pt &quot;Trebuchet MS&quot;;</string>
+        </property>
+        <property name="text">
+         <string>Pole stiffness (lbs): </string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QSpinBox" name="stiffnessSpinBox">
+        <property name="maximum">
+         <number>300</number>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QLabel" name="poleLenghtLabel">
+        <property name="styleSheet">
+         <string notr="true">font: 14pt &quot;Trebuchet MS&quot;;</string>
+        </property>
+        <property name="text">
+         <string>Pole lenght (m): </string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="1">
+       <widget class="QDoubleSpinBox" name="poleLenghtDoubleSpinBox"/>
+      </item>
+      <item row="4" column="0">
+       <widget class="QLabel" name="gripLabel">
+        <property name="styleSheet">
+         <string notr="true">font: 14pt &quot;Trebuchet MS&quot;;</string>
+        </property>
+        <property name="text">
+         <string>Grip (m): </string>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="1">
+       <widget class="QDoubleSpinBox" name="gripDoubleSpinBox"/>
+      </item>
+      <item row="5" column="0">
+       <widget class="QLabel" name="runwayLabel">
+        <property name="styleSheet">
+         <string notr="true">font: 14pt &quot;Trebuchet MS&quot;;</string>
+        </property>
+        <property name="text">
+         <string>Runway (steps): </string>
+        </property>
+       </widget>
+      </item>
+      <item row="5" column="1">
+       <widget class="QSpinBox" name="runwaySpinBox"/>
+      </item>
+      <item row="6" column="0">
+       <widget class="QLabel" name="executionLabel">
+        <property name="styleSheet">
+         <string notr="true">font: 14pt &quot;Trebuchet MS&quot;;</string>
+        </property>
+        <property name="text">
+         <string>Execution: </string>
+        </property>
+       </widget>
+      </item>
+      <item row="6" column="1">
+       <widget class="QComboBox" name="executionComboBox">
+        <item>
+         <property name="text">
+          <string>Run Through</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Planted</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Full Jump</string>
+         </property>
+        </item>
+       </widget>
+      </item>
+      <item row="7" column="0">
+       <widget class="QLabel" name="ratingLabel">
+        <property name="styleSheet">
+         <string notr="true">font: 14pt &quot;Trebuchet MS&quot;;</string>
+        </property>
+        <property name="text">
+         <string>Rating: </string>
+        </property>
+       </widget>
+      </item>
+      <item row="7" column="1">
+       <widget class="QSpinBox" name="ratingSpinBox"/>
+      </item>
+     </layout>
+    </widget>
+    <widget class="QPushButton" name="addJumpButton">
+     <property name="geometry">
+      <rect>
+       <x>90</x>
+       <y>370</y>
+       <width>131</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font: 14pt &quot;Trebuchet MS&quot;;</string>
+     </property>
+     <property name="text">
+      <string>Add Jump</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QPushButton" name="journalButton">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>530</y>
+      <width>181</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 18pt &quot;Trebuchet MS&quot;;</string>
+    </property>
+    <property name="text">
+     <string>Jumps Journal</string>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

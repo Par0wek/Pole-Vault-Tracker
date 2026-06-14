@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-257f511b2d6206402349.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "PoleVaultTracker",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "PoleVaultTracker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-PoleVaultTracker-Debug-db5ff4050899f261990b.json",
+					"name" : "PoleVaultTracker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "PoleVaultTracker_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-PoleVaultTracker_autogen-Debug-bb30cc58dde9a73e4066.json",
+					"name" : "PoleVaultTracker_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "PoleVaultTracker_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-PoleVaultTracker_autogen_timestamp_deps-Debug-0be57fd32b83b2590560.json",
+					"name" : "PoleVaultTracker_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/Projekty/PoleVaultTracker/PoleVaultTracker/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug",
+		"source" : "E:/Projekty/PoleVaultTracker/PoleVaultTracker"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

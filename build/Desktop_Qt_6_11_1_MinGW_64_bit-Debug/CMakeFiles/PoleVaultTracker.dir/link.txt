@@ -1,0 +1,3 @@
+D:\Programy\QT\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\PoleVaultTracker.dir/objects.a
+D:\Programy\QT\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\PoleVaultTracker.dir/objects.a @CMakeFiles\PoleVaultTracker.dir\objects1.rsp
+D:\Programy\QT\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\PoleVaultTracker.dir/objects.a -Wl,--no-whole-archive -o PoleVaultTracker.exe -Wl,--out-implib,libPoleVaultTracker.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\PoleVaultTracker.dir\linkLibs.rsp
